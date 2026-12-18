@@ -1,0 +1,6 @@
+configuration,seconds_per_run,last_mean,last_sd,best_mean,best_sd,best_per_seed,last_per_seed,avg100_reaches_195_at,reload_ok
+"Shallow (128-128), buffer 10,000",94,152,58,500,0,"[np.float64(500.0), np.float64(500.0), np.float64(500.0)]","[np.float64(233.8), np.float64(118.6), np.float64(104.8)]","[None, 427, 354]",True
+"Deep (256-128-64), buffer 10,000",85,160,89,291,44,"[np.float64(347.4), np.float64(240.6), np.float64(286.2)]","[np.float64(102.7), np.float64(92.1), np.float64(286.2)]","[None, None, 479]",True
+"Wide (512), buffer 10,000",49,230,191,372,105,"[np.float64(500.0), np.float64(241.8), np.float64(373.6)]","[np.float64(500.0), np.float64(98.4), np.float64(93.0)]","[499, None, None]",True
+"Shallow (128-128), buffer 1,000",100,129,28,496,5,"[np.float64(489.1), np.float64(500.0), np.float64(500.0)]","[np.float64(92.2), np.float64(159.3), np.float64(135.8)]","[494, 354, 315]",True
+"Shallow (128-128), buffer 50,000",94,256,178,406,134,"[np.float64(500.0), np.float64(216.6), np.float64(500.0)]","[np.float64(78.6), np.float64(190.2), np.float64(500.0)]","[None, None, 359]",True
